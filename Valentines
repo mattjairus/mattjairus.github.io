@@ -1,0 +1,47 @@
+<a href="https://your-valentine-link.com">Will you be my Valentine?</a>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Valentine's Link</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Will you be my Valentine? 💌</h1>
+        <button id="yesBtn">Yes</button>
+        <button id="noBtn">No</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+.container {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    margin-top: 100px;
+}
+button {
+    margin: 10px;
+    padding: 15px 30px;
+    font-size: 18px;
+    cursor: pointer;
+}
+#yesBtn {
+    background-color: #ff69b4;
+    color: pink;
+}
+#noBtn {
+    background-color: #6495ED;
+    color: blue;
+}document.getElementById('yesBtn').addEventListener('click', function() {
+    alert("Yay! Let's celebrate! 🎉");
+});
+
+document.getElementById('noBtn').addEventListener('click', function() {
+    alert("Are you sure?");
+});
+document.getElementById('noBtn').addEventListener('click', function() {
+    alert("why not");
+});
+document.getElementById('noBtn').addEventListener('click', function() {
+    alert("No worries, maybe we can be friends! 😊");
+<img src="valentines card.gif"
